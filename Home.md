@@ -1,4 +1,4 @@
-[[assets/liferay+graphql.jpg]]
+[[assets/liferay-qraphql.jpg]]
 
 # Welcome to the Liferay GraphQL wiki!
 
@@ -13,6 +13,6 @@ The GraphQL engine is based on the official Java implementation that can be foun
 [[assets/graphql-java.png]]
 
 You will find below some pages that will help you start using this Liferay module:
-* [Authentication](Authentication.md)
-* [API definition](API definition.md)
-* [Limitations](Limitations.md)
+* [Authentication](Authentication)
+* [API](API)
+* [Limitations](Limitations)
