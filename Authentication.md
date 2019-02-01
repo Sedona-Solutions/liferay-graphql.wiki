@@ -1,5 +1,3 @@
-# Authentication
-
 This module uses the JAX-RS Liferay extension and thus, it uses the OAuth2 modules to manage the authentication/authorization layer.
 
 It is important to configure the endpoint:

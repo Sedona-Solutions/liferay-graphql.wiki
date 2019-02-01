@@ -1,5 +1,3 @@
-# API definition
-
 ## GET /o/graphql/schema
 
 ### Description
