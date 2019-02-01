@@ -1,6 +1,6 @@
 [[assets/liferay-qraphql.jpg]]
 
-# Welcome to the Liferay GraphQL wiki!
+**Welcome to the Liferay GraphQL wiki!**
 
 This project aims to provide a simple and consistent GraphQL REST API to Liferay portal.
 
